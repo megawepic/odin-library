@@ -1,56 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Library</title>
     <script src="code.js" defer></script>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
     <div class="main-container">
-        <div class="header">
-            <div>MGP's library</div>
-            <button class="add-book" id="add-book"><img src="Images/plus-thick.svg" alt="plus for add book"></button>
+      <div class="header">
+        <div>MGP's library</div>
+        <button class="add-book" id="add-book">
+          <img src="Images/plus-thick.svg" alt="plus for add book" />
+        </button>
 
-            <dialog class="book-dialog" id="book-dialog">
+        <dialog class="book-dialog" id="book-dialog">
+          <form>
+            <label id="book-name">
+              Book title:
+              <input type="text" name="title" required />
+            </label>
 
-                <form>
-                    <label id="book-name">
-                        Book title:
-                        <input type="text" name="title" required>
-                    </label>
+            <label id="author-name">
+              Author:
+              <input type="text" name="author" id="author" required />
+            </label>
 
-                    <label id="author-name">
-                        Author:
-                        <input type="text" name="author" required>
-                    </label>
+            <label id="page-count">
+              pages:
+              <input type="number" name="pages" required />
+            </label>
 
-                    <label id="page-count">
-                        pages:
-                        <input type="number" name ="pages" required>
-                    </label>
+            <label class="check-read">
+              Read <input type="checkbox" id="read-status" />
+            </label>
 
-                        <label class="check-read">
-                            Read <input type="checkbox" id="read-status">
-                        </label>
+            <div class="dialog-btns">
+              <button id="close-btn" type="button">
+                <img src="Images/cancel.svg" alt="cancel button logo" />
+              </button>
+              <button id="confirm-btn" type="submit">
+                <img src="Images/book-check.svg" alt="add book logo" />
+              </button>
+            </div>
+          </form>
+        </dialog>
+      </div>
 
-                    <div class="dialog-btns">
-                        <button id="close-btn" type="button"><img src="Images/cancel.svg" alt="cancel button logo"></button>
-                        <button id="confirm-btn" type="submit"><img src="Images/book-check.svg" alt="add book logo"></button>
-                    </div>
-                </form>
-                
-            </dialog>
-        </div>
+      <div id="book-container"></div>
 
-        <div id="book-container">
-
-        </div>
-
-        <div class="footer">
-            <p>@MGP 2026</p>
-        </div>
+      <div class="footer">
+        <p>@MGP 2026</p>
+      </div>
     </div>
-</body>
+  </body>
 </html>
